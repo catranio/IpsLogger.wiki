@@ -12,6 +12,7 @@ ipslog::init::file("some.id", "filename", Severity::ALL, 10);
 2. Filename - the name of the file into which the logger will be written.
 3. [Severity]() - Alloy level.
 4. maxLogLevel - maximum alloying level within the Severity level.
+   - Default value: 10
 
 **Return value:** void
 
@@ -33,7 +34,7 @@ Writes data when the object is destroyed.
 
 Receives data using the input operator.
 ```c++
-iplog::Recorder{} << "Some data " << 1;
+ipslog::Recorder{} << "Some data " << 1;
 ```
 
 ### log
