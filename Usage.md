@@ -2,6 +2,18 @@
 1. Start using all functions with `ipslog::`! This is necessary for erasing from a binary file to work correctly.
 2. The logger must be registered before the logger function can be called. Use the library logger or write one yourself.
 
+## Log level
+```c++
+Severity::NONE;
+Severity::FATAL;
+Severity::ERROR;
+Severity::WARNING;
+Severity::INFO;
+Severity::TRACE;
+Severity::DEBUG;
+Severity::ALL;
+```
+
 ## Init function
 ### Init file logger
 ```c++
@@ -10,7 +22,7 @@ ipslog::init::file("some.id", "filename", Severity::ALL, 10);
 **Args:**
 1. Id - id of the logger to be registered.
 2. Filename - the name of the file into which the logger will be written.
-3. [Severity]() - Alloy level.
+3. Severity - Alloy level.
 4. maxLogLevel - maximum alloying level within the Severity level.
    - Default value: 10
 
@@ -21,7 +33,7 @@ ipslog::init::file("some.id", "filename", Severity::ALL, 10);
 ipslog::init::console(Severity::ALL, 10);
 ```
 **Args:**
-1. [Severity]() - Alloy level.
+1. Severity - Alloy level.
 2. maxLogLevel - maximum alloying level within the Severity level.
    - Default value: 10
 
