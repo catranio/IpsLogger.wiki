@@ -94,8 +94,8 @@ ipslog::debug(10, "some.id") << "Some value " << 1;
 /* register */
 namespace ips::logger {
     inline Recorder cpe_trace(level_t maxLevel) {
-		return Recorder{"cpe", Severity::TRACE, maxLevel};
-	}
+        return Recorder{"cpe", Severity::TRACE, maxLevel};
+    }
 }
 
 /* usage */
